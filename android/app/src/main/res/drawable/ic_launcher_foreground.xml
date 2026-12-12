@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 银色鼠标、键缝和指尖的蓝光。下面的坐标沿用 design/logo/icon.svg 的 1024 画布，缩放到自适应图标中间 72dp 的可见区 -->
+    <group android:scaleX="0.0703125" android:scaleY="0.0703125" android:translateX="18" android:translateY="18">
+        <group android:pivotX="512" android:pivotY="540" android:scaleX="1.1" android:scaleY="1.1" android:translateY="30">
+            <path android:fillColor="#0E000000" android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z" />
+        </group>
+        <group android:pivotX="512" android:pivotY="540" android:scaleX="1.07" android:scaleY="1.07" android:translateY="30">
+            <path android:fillColor="#14000000" android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z" />
+        </group>
+        <group android:pivotX="512" android:pivotY="540" android:scaleX="1.04" android:scaleY="1.04" android:translateY="30">
+            <path android:fillColor="#1C000000" android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z" />
+        </group>
+        <group android:pivotX="512" android:pivotY="540" android:scaleX="1.01" android:scaleY="1.01" android:translateY="30">
+            <path android:fillColor="#26000000" android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z" />
+        </group>
+        <!-- 机身 -->
+        <path android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="356.6" android:startY="214" android:endX="667.4" android:endY="810">
+                    <item android:offset="0" android:color="#FFFAFBFC" />
+                    <item android:offset="0.45" android:color="#FFC9CDD3" />
+                    <item android:offset="1" android:color="#FF7D838C" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 左上的反光 -->
+        <path android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="388" android:centerY="218" android:gradientRadius="220">
+                    <item android:offset="0" android:color="#D9FFFFFF" />
+                    <item android:offset="1" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 左右键之间的缝 -->
+        <path android:strokeColor="#FF4F555D" android:strokeWidth="7" android:strokeLineCap="round" android:pathData="M512,220 L512,420" />
+        <path android:strokeColor="#8CFFFFFF" android:strokeWidth="2.5" android:pathData="M516,218 L516,420" />
+        <!-- 边缘高光 -->
+        <path android:strokeWidth="3" android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear" android:startX="0" android:startY="214" android:endX="0" android:endY="810">
+                    <item android:offset="0" android:color="#E6FFFFFF" />
+                    <item android:offset="0.5" android:color="#26FFFFFF" />
+                    <item android:offset="1" android:color="#40000000" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 指尖落点 -->
+        <path android:pathData="M426,468 a86,86 0 1,0 172,0 a86,86 0 1,0 -172,0 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="512" android:centerY="468" android:gradientRadius="86">
+                    <item android:offset="0" android:color="#F28CC0FF" />
+                    <item android:offset="0.35" android:color="#735E9BFF" />
+                    <item android:offset="1" android:color="#003D7BFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:fillColor="#FFEAF3FF" android:strokeColor="#FF5E9BFF" android:strokeWidth="3" android:pathData="M495,468 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 Z" />
+    </group>
+</vector>

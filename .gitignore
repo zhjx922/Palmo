@@ -1,0 +1,23 @@
+.DS_Store
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+# 发版签名的密码
+android/keystore.properties
+*.jks
+*.keystore
+*.iml
+
+# Mac 助手（Go）
+desktop/build/
+
+# 构建产物（APK、.app）
+dist/
+
+# 调参用的传感器录制数据
+recordings/

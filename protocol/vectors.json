@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "frames": [
+    {
+      "name": "hello_phone",
+      "hex": "0c0101015869616f6d69203135",
+      "msg": {"type": "hello", "ver": 1, "role": 1, "name": "Xiaomi 15"}
+    },
+    {
+      "name": "hello_desktop",
+      "hex": "060101024d6163",
+      "msg": {"type": "hello", "ver": 1, "role": 2, "name": "Mac"}
+    },
+    {
+      "name": "hello_utf8_name",
+      "hex": "0f010101e68e8ce9a9ade6898be69cba",
+      "msg": {"type": "hello", "ver": 1, "role": 1, "name": "掌驭手机"}
+    },
+    {
+      "name": "ping",
+      "hex": "050201000000",
+      "msg": {"type": "ping", "seq": 1}
+    },
+    {
+      "name": "pong",
+      "hex": "050378563412",
+      "msg": {"type": "pong", "seq": 305419896}
+    },
+    {
+      "name": "move_right_1pt_up_2pt",
+      "hex": "05101000e0ff",
+      "msg": {"type": "move", "dx": 16, "dy": -32}
+    },
+    {
+      "name": "move_extremes",
+      "hex": "0510ff7f0080",
+      "msg": {"type": "move", "dx": 32767, "dy": -32768}
+    },
+    {
+      "name": "button_left_down",
+      "hex": "03110001",
+      "msg": {"type": "button", "button": 0, "down": true}
+    },
+    {
+      "name": "button_right_up",
+      "hex": "03110100",
+      "msg": {"type": "button", "button": 1, "down": false}
+    },
+    {
+      "name": "button_middle_down",
+      "hex": "03110201",
+      "msg": {"type": "button", "button": 2, "down": true}
+    },
+    {
+      "name": "scroll_smooth_content_down_10pt",
+      "hex": "06120000a00000",
+      "msg": {"type": "scroll", "dx": 0, "dy": 160, "notch": false}
+    },
+    {
+      "name": "scroll_notch_content_up_1",
+      "hex": "06120000ffff01",
+      "msg": {"type": "scroll", "dx": 0, "dy": -1, "notch": true}
+    },
+    {
+      "name": "scroll_smooth_horizontal",
+      "hex": "0612f0ff000000",
+      "msg": {"type": "scroll", "dx": -16, "dy": 0, "notch": false}
+    }
+  ]
+}

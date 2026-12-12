@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 主题图标（Android 13 起）只用这一层的轮廓：机身，镂空键缝和指尖落点。下面的坐标沿用 design/logo/icon.svg 的 1024 画布，缩放到自适应图标中间 72dp 的可见区 -->
+    <group android:scaleX="0.0703125" android:scaleY="0.0703125" android:translateX="18" android:translateY="18">
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+            android:pathData="M512,214 C652,214 734,318 734,466 L734,590 C734,716 636,810 512,810 C388,810 290,716 290,590 L290,466 C290,318 372,214 512,214 Z M506,214 L518,214 L518,428 L506,428 Z M484,468 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 Z" />
+    </group>
+</vector>
